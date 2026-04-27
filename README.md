@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 OpenCart Greece 🇬🇷
 
-<!--
-**ai-user-csl/ai-user-csl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Επαγγελματική υποστήριξη OpenCart στην Ελλάδα από το 2012.**
 
-Here are some ideas to get you started:
+🛒 [Υποστήριξη OpenCart → support.opencartgreece.gr](https://support.opencartgreece.gr)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Παρέχουμε ολοκληρωμένες υπηρεσίες e-commerce:
+
+- 🚀 Εγκατάσταση & παραμετροποίηση OpenCart
+- 💳 Ελληνικές πύλες πληρωμών (Alpha Bank, Eurobank, Piraeus, Viva Wallet)
+- 📦 Ελληνικές μεταφορικές εταιρείες
+- 🔒 Ασφάλεια & αναβαθμίσεις
+- 🎨 Custom themes & modules
+- 🔄 Μεταφορά δεδομένων από άλλες πλατφόρμες
+
+---
+
+*Εξυπηρέτηση πελατών σε Ελλάδα και Κύπρο | [support.opencartgreece.gr](https://support.opencartgreece.gr)*
